@@ -1,0 +1,9 @@
+{
+  "key": "double_spike",
+  "displayName": "Double Spike",
+  "category": "hazard",
+  "collision": "hazard",
+  "visual": "double_spike",
+  "gameVersion": "2.2081",
+  "implementationStatus": "definition-only"
+}
