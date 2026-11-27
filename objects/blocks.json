@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "2.2081",
+  "groups": [
+    {
+      "name": "blocks",
+      "objects": [
+        { "key": "neon_block", "displayName": "Neon Block", "description": "Solid block with a glowing neon edge.", "category": "block", "collision": "solid", "visual": "neon" },
+        { "key": "glass_block", "displayName": "Glass Block", "description": "Transparent-looking solid block.", "category": "block", "collision": "solid", "visual": "glass" },
+        { "key": "animated_block", "displayName": "Animated Block", "description": "Solid block with an animated appearance.", "category": "block", "collision": "solid", "visual": "animated" },
+        { "key": "changing_texture_block", "displayName": "Changing Texture Block", "description": "Solid block whose visual texture can change.", "category": "block", "collision": "solid", "visual": "changing_texture" }
+      ]
+    },
+    {
+      "name": "spikes",
+      "objects": [
+        { "key": "double_spike", "displayName": "Double Spike", "description": "Two-point hazard.", "category": "hazard", "collision": "hazard", "visual": "double_spike" },
+        { "key": "round_spike", "displayName": "Round Spike", "description": "Rounded hazard.", "category": "hazard", "collision": "hazard", "visual": "round_spike" },
+        { "key": "electric_spike", "displayName": "Electric Spike", "description": "Hazard with an electric visual effect.", "category": "hazard", "collision": "hazard", "visual": "electric" },
+        { "key": "neon_spike", "displayName": "Neon Spike", "description": "Hazard with a neon outline.", "category": "hazard", "collision": "hazard", "visual": "neon" },
+        { "key": "animated_spike", "displayName": "Animated Spike", "description": "Hazard with an animated appearance.", "category": "hazard", "collision": "hazard", "visual": "animated" }
+      ]
+    }
+  ]
+}
