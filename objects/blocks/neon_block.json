@@ -1,0 +1,9 @@
+{
+  "key": "neon_block",
+  "displayName": "Neon Block",
+  "category": "block",
+  "collision": "solid",
+  "visual": "neon",
+  "gameVersion": "2.2081",
+  "implementationStatus": "definition-only"
+}
