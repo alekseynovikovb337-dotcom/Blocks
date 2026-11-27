@@ -1,0 +1,9 @@
+{
+  "key": "electric_spike",
+  "displayName": "Electric Spike",
+  "category": "hazard",
+  "collision": "hazard",
+  "visual": "electric",
+  "gameVersion": "2.2081",
+  "implementationStatus": "definition-only"
+}
