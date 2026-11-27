@@ -1,0 +1,9 @@
+{
+  "key": "changing_texture_block",
+  "displayName": "Changing Texture Block",
+  "category": "block",
+  "collision": "solid",
+  "visual": "changing_texture",
+  "gameVersion": "2.2081",
+  "implementationStatus": "definition-only"
+}
