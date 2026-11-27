@@ -1,27 +1,31 @@
 # Chaos Objects
 
-Geode mod project for Geometry Dash 2.2081 (Android target).
+Geode mod project for Geometry Dash 2.2081 (Android arm64).
 
-## Object set
+## Blocks
+- Neon Block — shiny-outline sprite, solid-block collision.
+- Glass Block — translucent beveled sprite, solid-block collision.
+- Animated Block — distinct mechanical sprite (currently static).
+- Changing Texture Block — distinct gradient sprite (currently static).
 
-### Blocks
-- Neon Block
-- Glass Block
-- Animated Block
-- Changing Texture Block
+## Spikes
+- Double Spike — distinct multi-spike sprite, standard spike collision.
+- Round Spike — round hazard sprite, standard spike collision.
+- Electric Spike — electric visual sprite, standard spike collision.
+- Neon Spike — shiny-outline sprite, standard spike collision.
+- Animated Spike — fireball visual sprite (currently static), standard spike collision.
 
-### Spikes
-- Double Spike
-- Round Spike
-- Electric Spike
-- Neon Spike
-- Animated Spike
+## Custom trigger entries
+- Random — inherits native Random Trigger behavior and settings.
+- Speed — inherits native TimeWarp behavior and settings.
+- Screen Effect — inherits native Shock Wave shader trigger behavior and settings.
+- Chaos — inherits native Advanced Random behavior and settings.
 
-The object catalog lives in `objects/blocks.json` and its C++ counterpart in
-`src/objects/blocks.hpp`.
+Color Pulse, Shake and Gravity are not duplicated.
 
-These files define the intended objects; they are not yet a compiled or
-in-game-tested Geode implementation. The next step is to connect each entry to
-real editor registration, sprites, serialization, and verified collision
-behavior. Existing Color Pulse, Shake, and Gravity triggers are intentionally
-not included in this object set.
+## Implementation notes
+Custom objects use built-in Geometry Dash sprite frames, not a new custom sprite atlas yet.
+Animated Block and Animated Spike are visual prototypes and do not animate yet.
+The trigger entries reuse native trigger implementations; they are custom editor entries,
+not newly invented trigger engines. Build success does not replace in-game testing on
+Geometry Dash 2.2081 Android arm64.
