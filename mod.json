@@ -1,0 +1,13 @@
+{
+  "geode": "5.11.2",
+  "version": "0.1.0",
+  "id": "alekseynovikovb337.chaos-objects",
+  "name": "Chaos Objects",
+  "developer": "alekseynovikovb337-dotcom",
+  "description": "Adds custom solid block and spike variants to the Geometry Dash editor.",
+  "repository": "https://github.com/alekseynovikovb337-dotcom/Blocks",
+  "tags": ["editor", "gameplay"],
+  "gd": {
+    "android": "2.2081"
+  }
+}
