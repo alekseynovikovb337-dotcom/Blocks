@@ -1,0 +1,9 @@
+{
+  "key": "glass_block",
+  "displayName": "Glass Block",
+  "category": "block",
+  "collision": "solid",
+  "visual": "glass",
+  "gameVersion": "2.2081",
+  "implementationStatus": "definition-only"
+}
