@@ -187,20 +187,20 @@ class $modify(GameObjectFactoryExt, GameObject) {
             if (!object) return nullptr;
             object->setUserObject("config"_spr, config);
 
-            object->customSetup();
-
             gd::string frame = ObjectToolbox::sharedState()->intKeyToFrame(
                 config->m_refObjectID
             );
             object->addColorSprite(frame);
             object->setupCustomSprites(frame);
 
-            // Set custom sprite if specified
+            // Apply the custom sprite before setup callback so visual changes
+            // (color/opacity and other per-object styling) affect the final sprite.
             if (!config->m_spriteFrame.empty()) {
                 object->initWithSpriteFrameName(config->m_spriteFrame.c_str());
             }
 
             object->m_objectID = p0;
+            object->customSetup();
             return object;
         }
         return GameObject::createWithKey(p0);
