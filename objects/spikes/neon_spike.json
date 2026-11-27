@@ -1,0 +1,9 @@
+{
+  "key": "neon_spike",
+  "displayName": "Neon Spike",
+  "category": "hazard",
+  "collision": "hazard",
+  "visual": "neon",
+  "gameVersion": "2.2081",
+  "implementationStatus": "definition-only"
+}
