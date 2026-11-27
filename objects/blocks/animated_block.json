@@ -1,0 +1,9 @@
+{
+  "key": "animated_block",
+  "displayName": "Animated Block",
+  "category": "block",
+  "collision": "solid",
+  "visual": "animated",
+  "gameVersion": "2.2081",
+  "implementationStatus": "definition-only"
+}
