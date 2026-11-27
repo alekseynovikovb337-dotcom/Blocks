@@ -1,0 +1,9 @@
+{
+  "key": "round_spike",
+  "displayName": "Round Spike",
+  "category": "hazard",
+  "collision": "hazard",
+  "visual": "round_spike",
+  "gameVersion": "2.2081",
+  "implementationStatus": "definition-only"
+}
