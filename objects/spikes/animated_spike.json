@@ -1,0 +1,9 @@
+{
+  "key": "animated_spike",
+  "displayName": "Animated Spike",
+  "category": "hazard",
+  "collision": "hazard",
+  "visual": "animated",
+  "gameVersion": "2.2081",
+  "implementationStatus": "definition-only"
+}
